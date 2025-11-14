@@ -22,7 +22,7 @@ Custom colors and text can be set using using `.override`:
     background_color = "#282a36";    # Dark background
     lambda1_stroke = "#ff0000";      # Change lambda 1 stroke to red
     lambda1_fill = "#ffcccc";        # Add a light red fill
-    text_content = "NixOS 24.11";  # Change the text
+    text_content = "NixOS ftw";  # Change the text
     text_color = "#ffffff";        # White text
     text_font = "JetBrains Mono";  # Custom font
   }
